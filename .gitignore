@@ -1,0 +1,36 @@
+# Variables de entorno, contraseñas y claves locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Configuraciones locales de editor / IDE y sistema operativo
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Dependencias y archivos temporales / caché
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Binarios, compilados y artefactos de build
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.class
+*.o
+*.out
+dist/
+build/
+target/
